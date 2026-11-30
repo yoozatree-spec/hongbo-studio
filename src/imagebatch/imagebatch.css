@@ -1,0 +1,35 @@
+/* 사진 여러 장 손질 화면. 색·간격은 tokens.css 변수만 쓴다. */
+.ib-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-5); align-items: start; }
+.ib-files, .ib-side { min-width: 0; }
+
+.ib-list-head { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-2); flex-wrap: wrap; }
+
+.ib-row-main { flex: 1; min-width: 0; }
+.ib-meta { font-size: var(--fs-xs); overflow-wrap: anywhere; }
+.ib-working { color: var(--accent); font-weight: 700; }
+
+.ib-fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.ib-fieldset:disabled { opacity: 0.6; }
+.ib-legend { padding: 0; font-size: var(--fs-lg); font-weight: 700; }
+.ib-section { padding-top: var(--sp-3); border-top: 1px solid var(--border); }
+.ib-section h3 { font-size: var(--fs-md); }
+/* 한쪽에만 오류 문구가 떠도 두 입력칸의 윗선이 맞도록 */
+.ib-row-top { align-items: flex-start; }
+
+.ib-posgrid { display: grid; grid-template-columns: repeat(3, var(--h-control)); gap: var(--sp-1); }
+.ib-posgrid .btn { border-color: var(--border-input); color: var(--text-muted); }
+.ib-posgrid .btn[aria-pressed='true'] { border-color: var(--accent); color: var(--accent); }
+.ib-dot { width: var(--sp-2); height: var(--sp-2); border-radius: 50%; background: currentColor; }
+
+.ib-note { font-size: var(--fs-xs); color: var(--warning); padding: var(--sp-2); border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface-2); }
+.ib-example { overflow-wrap: anywhere; }
+
+.ib-actions .btn { width: 100%; }
+
+@media (min-width: 900px) {
+  .ib-layout { grid-template-columns: minmax(0, 1fr) calc(var(--w-right) + var(--sp-7)); }
+  .ib-side {
+    position: sticky; top: var(--sp-4);
+    max-height: calc(100vh - var(--h-header) - var(--sp-6)); overflow-y: auto;
+  }
+}

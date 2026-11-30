@@ -1,0 +1,35 @@
+/* PDF 손질 전용. 색과 간격은 tokens.css 의 변수만 쓴다. */
+
+/* .page 는 flex 라서 hidden 속성이 먹도록 다시 못박는다. */
+.pt-page > [hidden] { display: none; }
+
+.pt-busy { opacity: 0.6; }
+
+.pt-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--sp-3) var(--sp-4);
+  align-items: start;
+}
+.pt-wide { grid-column: 1 / -1; }
+
+.pt-note { margin: 0; font-size: var(--fs-sm); }
+
+.pt-row { flex-wrap: wrap; row-gap: var(--sp-1); }
+.pt-meta { font-size: var(--fs-xs); white-space: nowrap; }
+.pt-meta.status-err { white-space: normal; }
+.pt-actions { display: flex; gap: var(--sp-1); margin-left: auto; flex: none; }
+
+.pt-text {
+  min-height: 220px;
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 480px) {
+  .pt-options { grid-template-columns: 1fr; }
+  /* 좁은 화면에서는 이름이 한 줄을 다 쓰고, 정보와 버튼이 아랫줄로 내려간다. */
+  .pt-row .file-name { flex-basis: 100%; }
+  .pt-row .file-thumb + .file-name { flex-basis: calc(100% - 40px - var(--sp-3)); }
+}

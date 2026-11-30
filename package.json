@@ -1,0 +1,43 @@
+{
+  "name": "hongbo-studio",
+  "license": "MIT",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "contrast": "node scripts/contrast.mjs docs/design/tokens.json"
+  },
+  "dependencies": {
+    "@fontsource/black-han-sans": "^5.3.0",
+    "@fontsource/do-hyeon": "^5.3.0",
+    "@fontsource/gowun-batang": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/jua": "^5.3.0",
+    "@fontsource/nanum-myeongjo": "^5.3.0",
+    "@fontsource/nanum-pen-script": "^5.3.0",
+    "@fontsource/noto-sans-kr": "^5.3.1",
+    "@fontsource/playfair-display": "^5.3.0",
+    "fflate": "^0.8.3",
+    "idb-keyval": "^6.3.0",
+    "konva": "^10.11.0",
+    "lucide-react": "^1.83.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-konva": "^19.3.2",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

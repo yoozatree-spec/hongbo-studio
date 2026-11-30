@@ -1,0 +1,47 @@
+/* docs/design/tokens.json 과 같은 값. 부품에서는 이 변수만 쓴다. */
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-2: #eef0f3;
+  --canvas: #e3e6ea;
+  --border: #d9dde3;
+  --border-input: #7f8894;
+  --text: #1a1d21;
+  --text-muted: #5b6470;
+  --accent: #2f55d4;
+  --accent-hover: #2647b5;
+  --accent-soft: #e7ecfb;
+  --on-accent: #ffffff;
+  --danger: #c92a2a;
+  --success: #23783a;
+  --warning: #8f5600;
+
+  --font-ui: 'Noto Sans KR', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-md: 14px;
+  --fs-lg: 16px;
+  --fs-xl: 20px;
+  --fs-2xl: 28px;
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 12px;
+
+  --shadow-sm: 0 1px 2px rgba(20, 24, 31, 0.08);
+  --shadow-md: 0 4px 16px rgba(20, 24, 31, 0.12);
+
+  --h-header: 52px;
+  --w-left: 264px;
+  --w-right: 288px;
+  --w-content: 1120px;
+  --h-control: 34px;
+}
